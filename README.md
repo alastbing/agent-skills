@@ -1,30 +1,42 @@
-# Agent Skills by alastbing (draft, not published)
+# Agent Skills by alastbing
 
-Two skills distilled from real, repeated workflows — not written from theory.
+从真实、反复跑通的工作流里蒸馏出的 Agent Skills，不是纸上谈兵。
+Battle-tested Agent Skills distilled from real, repeated workflows — not written from theory.
 
-| Skill | What it does | Born from |
+**无需写代码**：把 Skill 装进你的 AI 智能体，用一句话说清要做什么，智能体读完 Skill 说明书自行执行——抓数、核对、告警、画图都由智能体完成，你不用写一行代码、不用跑脚本。
+**No code required**: install a skill into your AI agent and say what you want in one sentence. The agent reads the skill manual and does the fetching, checking, alerting, and charting itself — you write no code and run no scripts.
+
+## Skills 一览 / Skill list
+
+| Skill | 功能 / What it does | 出处 / Born from |
 |---|---|---|
-| `mirror-consistency-check` | Verifies a mirrored/migrated page or dashboard against a source inventory, in the rendered output, before anyone may claim "consistent" | A nine-chart dashboard mirror that reported "aligned" while six charts weren't rendering and axes had been silently changed |
-| `x-post-verification` | Claim-by-claim verification of viral social posts with a four-grade verdict, concept-swap detection, undisclosed-link and conflict-of-interest audit | Repeated hot-post checks where a real quote was welded to a sales pitch |
+| `mirror-consistency-check` | 镜像/迁移页面与源清单逐项核对，渲染层点验完才许报「一致」/ Verifies a mirrored or migrated page against a source inventory in the rendered output before anyone may claim "consistent" | 九图看板镜像曾报「已对齐」而六图未渲染、横轴被擅自改动 / A nine-chart dashboard mirror that reported "aligned" while six charts weren't rendering and axes had been silently changed |
+| `x-post-verification` | 病毒式帖子逐条拆 claim 核查，四档结论，查概念偷换、外链未披露与利益冲突 / Claim-by-claim verification of viral social posts with a four-grade verdict, concept-swap detection, undisclosed-link and conflict-of-interest audit | 多次热点帖核查：真引言被焊上喊单话术 / Repeated hot-post checks where a real quote was welded to a sales pitch |
+| `macro-data-watch` | 宏观数据监控：官方源抓取、预期对照、偏离阈值告警、时间线去重、图表关键节点标注 / Macro data monitoring: official-source fetching, expectation comparison, threshold alerts, timeline dedup, chart key-node annotation | 每日中美经济数据监控实跑 / Daily China–US economic data monitoring in production |
 
-## Install (once published)
+## 安装 / Install
 
 ```bash
 npx skills add alastbing/agent-skills
 ```
 
-Or copy either skill folder into your agent's skills directory. Each skill is
-a single `SKILL.md` — no code, no dependencies.
+或把任意 skill 文件夹复制到你智能体的 skills 目录。每个 skill 就是一份 `SKILL.md`，无代码、无依赖。
+Or copy any skill folder into your agent's skills directory. Each skill is a single `SKILL.md` — no code, no dependencies.
 
-## Proposed repo layout
+## 仓库结构 / Layout
 
 ```
 agent-skills/
 ├── README.md
-├── mirror-consistency-check/SKILL.md
-└── x-post-verification/SKILL.md
+└── skills/
+    ├── mirror-consistency-check/SKILL.md
+    ├── x-post-verification/SKILL.md
+    └── macro-data-watch/SKILL.md
 ```
 
-One repo, two skills: stars concentrate instead of splitting, and the repo
-can grow skill by skill (macro-data monitoring and chart annotation are
-next candidates).
+一个仓装多个 skill：star 不分散，后续逐个往里加（图表标注、人物关系图证据、交易门控在候选名单上）。
+One repo, many skills: stars concentrate instead of splitting, and the repo grows skill by skill (chart annotation, relationship-graph evidence, and trading gates are next candidates).
+
+## 配套项目 / Related
+
+- [cn-macro-watch](https://github.com/alastbing/cn-macro-watch)：中文宏观数据监控工具，`macro-data-watch` skill 的实跑项目 / Chinese macro data monitoring tool; the production project behind the `macro-data-watch` skill.
