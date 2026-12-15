@@ -10,10 +10,10 @@ Battle-tested Agent Skills distilled from real, repeated workflows — not writt
 
 | Skill | 功能 / What it does | 出处 / Born from |
 |---|---|---|
-| `mirror-consistency-check` | 镜像/迁移页面与源清单逐项核对，渲染层点验完才许报「一致」/ Verifies a mirrored or migrated page against a source inventory in the rendered output before anyone may claim "consistent" | 九图看板镜像曾报「已对齐」而六图未渲染、横轴被擅自改动 / A nine-chart dashboard mirror that reported "aligned" while six charts weren't rendering and axes had been silently changed |
+| `mirror-consistency-check` | 镜像/迁移页面与源清单逐项核对，渲染层点验完才许报「一致」/ Verifies a mirrored or migrated page against a source inventory in the rendered output before anyone may claim "consistent" | 看板镜像与迁移的真实事故复盘 / Postmortems of real dashboard mirror and migration failures |
 | `x-post-verification` | 病毒式帖子逐条拆 claim 核查，四档结论，查概念偷换、外链未披露与利益冲突 / Claim-by-claim verification of viral social posts with a four-grade verdict, concept-swap detection, undisclosed-link and conflict-of-interest audit | 多次热点帖核查：真引言被焊上喊单话术 / Repeated hot-post checks where a real quote was welded to a sales pitch |
-| `cognitive-awakening` | 认知觉醒教练：急迫审计、信息审计、草台班子审计、断奶审计、身体审计，落到行动差清单 / Cognitive-awakening coach: urgency, information, stage, weaning and body audits ending in an action-gap list | 随记 57 条的认知框架蒸馏 / Distilled from 57 personal notes on cognition and awakening |
-| `wealth-freedom-coach` | 财富自由教练：自由月数、现金流第一、别归零、30 万坎、财富日九模块 / Wealth-freedom coach: freedom months, cashflow first, never go to zero, the 300k line, nine-module wealth day | Noah 框架 + 随记财富条目蒸馏 / Noah's framework distilled with the notes' wealth entries |
+| `cognitive-awakening` | 认知觉醒教练：急迫审计、信息审计、草台班子审计、断奶审计、身体审计，落到行动差清单 / Cognitive-awakening coach: urgency, information, stage, weaning and body audits ending in an action-gap list | 长期认知框架与决策复盘蒸馏 / Distilled from a long-running cognition framework and decision reviews |
+| `wealth-freedom-coach` | 财富自由教练：自由月数、现金流第一、别归零、30 万坎、财富日九模块 / Wealth-freedom coach: freedom months, cashflow first, never go to zero, the 300k line, nine-module wealth day | Noah《How to master the game of money》框架 + 实跑财务规划 / Noah's "How to master the game of money" framework plus live financial planning |
 | `macro-data-watch` | 宏观数据监控：官方源抓取、预期对照、偏离阈值告警、时间线去重、图表关键节点标注 / Macro data monitoring: official-source fetching, expectation comparison, threshold alerts, timeline dedup, chart key-node annotation | 每日中美经济数据监控实跑 / Daily China–US economic data monitoring in production |
 
 ## 安装 / Install
