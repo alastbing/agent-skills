@@ -29,12 +29,18 @@ Or copy any skill folder into your agent's skills directory. Each skill is a sin
 
 ```
 agent-skills/
-├── README.md
-└── skills/
-    ├── mirror-consistency-check/SKILL.md
-    ├── x-post-verification/SKILL.md
-    ├── wealth-freedom-coach/SKILL.md
-    └── macro-data-watch/SKILL.md
+├── README.md                        # 本说明 / This readme
+└── skills/                          # 技能目录 / Skills
+    ├── mirror-consistency-check/    # 镜像一致性核对 / Mirror consistency check
+    │   └── SKILL.md
+    ├── x-post-verification/         # X 帖核查 / X post verification
+    │   └── SKILL.md
+    ├── cognitive-awakening/         # 认知觉醒教练 / Cognitive awakening coach
+    │   └── SKILL.md
+    ├── wealth-freedom-coach/        # 财富自由教练 / Wealth freedom coach
+    │   └── SKILL.md
+    └── macro-data-watch/            # 宏观数据监控 / Macro data watch
+        └── SKILL.md
 ```
 
 一个仓装多个 skill：star 不分散，后续逐个往里加（图表标注、人物关系图证据、交易门控在候选名单上）。
