@@ -34,6 +34,7 @@ Or copy any skill folder into your agent's skills directory. Each skill is a sin
 ## 上架渠道 / Listed on
 
 - **skills.sh**（Vercel）：`npx skills add alastbing/agent-skills`，单装 `npx skills add alastbing/agent-skills --skill <name>` / Install all or one skill via the skills CLI.
+- **能市 NengShi**：[alastbing.github.io/nengshi](https://alastbing.github.io/nengshi/) 精选目录收录，中文简介+安全评级 / Curated listing with Chinese intros and safety grades.
 - **腾讯 SkillHub**：上架准备中 / Listing in preparation.
 - **魔搭 ModelScope Skills 中心**：上架准备中 / Listing in preparation.
 
