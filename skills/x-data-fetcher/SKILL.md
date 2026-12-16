@@ -29,23 +29,42 @@ Fields / 字段：`tweet.text` 正文、`tweet.author.name/screen_name` 作者�
 Limit: single post only — no thread chain, no reply list.
 局限：只有单帖，没有长串链和回复列表。
 
-### Level 2 — Threads via syndication / 第二级：syndication 长串
+### Level 2 — Syndication supplement / 第二级：syndication 补充
 
-For full author threads, replies, quotes, Note tweets and X Articles,
-use the embed syndication endpoint (method credited to
-nyanshiba/muse-tan, MIT):
-读作者长串、回复、引用、Note、Article 全文，用嵌入 syndication
-端点（方法出处 nyanshiba/muse-tan，MIT）：
+Only as a supplement (link-preview card, media variants) or when
+Level 1 is rate-limited. Verified 2026-12-17 across long/short/photo/
+video/link posts: syndication truncates long-post text (~170 chars,
+note_tweet gives only an id), and returns NO reply chain, NO parent
+field, NO search. Method credited to nyanshiba/muse-tan (MIT).
+仅作补充（链接预览卡片、媒体变体）或第一级被限流时用。
+2026-12-17 多类帖实测：长帖正文截断约170字（note_tweet 只给 id），
+无回复链、无 parent 字段、无搜索。方法出处 nyanshiba/muse-tan（MIT）。
 
 ```bash
 curl -s -A 'Mozilla/5.0' 'https://cdn.syndication.twimg.com/tweet-result?id=<id>&lang=en&token=a'
 ```
 
-Fields / 字段：`text`、`user.name/screen_name`、`created_at`、
-`favorite_count`、`parent`（回复链上一条，递归抓取拼长串）、
-`quoted_tweet` 引用帖。Walk `parent` upward to rebuild the thread;
-fetch each id the same way.
-沿 `parent` 逐级向上抓、拼回完整长串。
+Fields / 字段：`text`（可能截断）、`user`、`created_at`、
+`favorite_count`、`conversation_count`（仅回复数）、`card`
+（链接预览大图/缩略图，fxtwitter 无此字段）、`photos/video`
+（媒体与变体）。Deleted/nonexistent id returns HTTP 404.
+已删/不存在 id 返回 404。
+
+## Verified comparison (2026-12-17) / 实测对比
+
+| | fxtwitter | syndication |
+|---|---|---|
+| Long-post text 长帖正文 | full 全文 | truncated ~170 chars 截断 |
+| Author/stats 作者互动 | rich (followers, views, bookmarks) 全 | basic (favorite/conversation count) 基础 |
+| Media 媒体 | direct mp4/photo URLs 直链 | variants/poster 变体 |
+| Link card 链接卡片 | none 无 | preview image 有 |
+| Reply chain 回复链 | count only 仅计数 | count only 仅计数 |
+| Search 搜索 | none 无 | none 无 |
+| Stability 稳定性 | transient 403 under rapid calls, recovers in ~20s 快速连打短暂403 | steady in tests 实测稳定 |
+| Deleted post 已删帖 | error/empty 报错 | HTTP 404 |
+
+Quote/poll/Article posts were not in the test set; do not claim them.
+引用/投票/Article 未在实测集内，不得宣称支持。
 
 Risk / 风险：this endpoint is unofficial and undocumented; X may change
 or retire it without notice — sudden failure means upstream change, fall
@@ -69,5 +88,4 @@ ask before using saved logins — never log in silently.
   汇报注明数据来自哪一级；抓到≠证实，核查另走核查流程。
 - Quote sparingly; summarize long threads instead of reposting them.
   长串以摘要为主，不整段搬运。
-- Respect rate limits: one post at a time, no polling loops.
-  一次一帖，不轮询。
+- Respect rate limits: space calls out; rapid bursts trigger fxtwitter 403s (recover ~20s) — then fall to Level 2. 一次一帖、间隔调用；连打触发403时退第二级。
