@@ -17,7 +17,6 @@ Battle-tested Agent Skills distilled from real, repeated workflows — not writt
 | `personal-notes` | 个性化记录工具：智能体帮你生成并维护替代笔记类 APP 的私人记录系统，存转录+原图、标签、回忆 / Personal notes: your agent builds and runs a private recording tool replacing commercial notes apps — transcription plus originals, tags, recall | 长期实跑的私人记录系统 / A long-running private recording system in daily use |
 | `dashboard-builder` | 可视化看板生成器：一句话生成带服务端持久化的看板，页签模块、状态徽章、渲染层点验、持续维护 / Visual dashboard generator: one sentence builds a persistent server-backed board — tabbed modules, status badge, render-level verification, ongoing maintenance | 数十块实跑看板的构建与维护经验 / Experience from building and maintaining dozens of live dashboards |
 | `github-maintainer` | GitHub 全权维护：建仓、代码、双语文档、推送、Pages、Actions、维护日志，一句话全办 / GitHub maintainer: repos, code, bilingual docs, pushes, Pages, Actions, maintenance log — one sentence, all handled | 长期全权维护 GitHub 账号的实跑规则 / Rules from long-running full delegation of a GitHub account |
-| `nengshi-find` | 能市找技能：四级级联找 skill——先查能市精选目录，再查 skills.sh、GitHub、全网，展示候选与安全评级，确认后安装并告知触发 / NengShi skill finder: four-level cascade — NengShi catalog, skills.sh, GitHub, open web — candidates with safety grades, install after confirmation, trigger explained | 能市精选站（alastbing.github.io/nengshi）实跑目录 + find-skills 级联思路 / The live NengShi catalog plus the find-skills cascade idea |
 | `macro-data-watch` | 宏观数据监控：官方源抓取、预期对照、偏离阈值告警、时间线去重、图表关键节点标注 / Macro data monitoring: official-source fetching, expectation comparison, threshold alerts, timeline dedup, chart key-node annotation | 每日中美经济数据监控实跑 / Daily China–US economic data monitoring in production |
 
 ## 安装 / Install
@@ -56,7 +55,6 @@ agent-skills/
     │   └── SKILL.md
     ├── github-maintainer/           # GitHub 全权维护 / GitHub maintainer
     │   └── SKILL.md
-    ├── nengshi-find/                # 能市找技能 / NengShi skill finder
     │   └── SKILL.md
     └── macro-data-watch/            # 宏观数据监控 / Macro data watch
         └── SKILL.md
