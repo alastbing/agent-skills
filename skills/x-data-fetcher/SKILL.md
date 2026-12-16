@@ -1,6 +1,6 @@
 ---
 name: x-data-fetcher
-description: Fetch X (Twitter) post data without login — single posts via fxtwitter API, full threads/replies/quotes/Articles via X syndication endpoint, browser as fallback. Use whenever the user shares an X link or asks to read/fetch/verify an X post, thread, or article. 获取X数据：免登录抓X帖子——单帖走fxtwitter、长串/回复/引用/Article走syndication端点、浏览器兜底；用户甩X链接或让读/抓/核查X帖长串时触发。
+description: Fetch X (Twitter) post data without login — single posts via fxtwitter API, quotes/cards via X syndication endpoint (reply chains NOT included — browser or official API needed), browser as fallback. Use whenever the user shares an X link or asks to read/fetch/verify an X post, thread, or article. 获取X数据：免登录抓X帖子——单帖走fxtwitter、引用/卡片走syndication端点（不含回复链，回复需浏览器或官方API）、浏览器兜底；用户甩X链接或让读/抓/核查X帖长串时触发。
 ---
 
 # X Data Fetcher / 获取X数据
