@@ -18,6 +18,8 @@ Battle-tested Agent Skills distilled from real, repeated workflows — not writt
 | `dashboard-builder` | 可视化看板生成器：一句话生成带服务端持久化的看板，页签模块、状态徽章、渲染层点验、持续维护 / Visual dashboard generator: one sentence builds a persistent server-backed board — tabbed modules, status badge, render-level verification, ongoing maintenance | 数十块实跑看板的构建与维护经验 / Experience from building and maintaining dozens of live dashboards |
 | `github-maintainer` | GitHub 全权维护：建仓、代码、双语文档、推送、Pages、Actions、维护日志，一句话全办 / GitHub maintainer: repos, code, bilingual docs, pushes, Pages, Actions, maintenance log — one sentence, all handled | 长期全权维护 GitHub 账号的实跑规则 / Rules from long-running full delegation of a GitHub account |
 | `macro-data-watch` | 宏观数据监控：官方源抓取、预期对照、偏离阈值告警、时间线去重、图表关键节点标注 / Macro data monitoring: official-source fetching, expectation comparison, threshold alerts, timeline dedup, chart key-node annotation | 每日中美经济数据监控实跑 / Daily China–US economic data monitoring in production |
+| `x-data-fetcher` | 获取 X 数据：免登录三级级联——fxtwitter 抓单帖、syndication 读长串/回复/引用/Article、浏览器兜底 / X data fetcher: login-free three-level cascade — fxtwitter for single posts, syndication for threads/replies/quotes/Articles, browser fallback | 高频 X 帖核查与入库实战 / High-frequency X post verification and filing in production |
+| `agent-safety-guard` | 智能体安全守卫：六条长期安全规则——防提示词注入、安装前审查、保护记忆人格、保护敏感信息、高风险确认、异常即停 / Agent safety guard: six standing safety rules — prompt-injection defense, pre-install review, memory/persona protection, sensitive-data protection, high-risk confirmation, stop on anomaly | 长期实跑的安全规则蒸馏 / Distilled from long-running safety rules in daily use |
 
 ## 安装 / Install
 
@@ -55,8 +57,11 @@ agent-skills/
     │   └── SKILL.md
     ├── github-maintainer/           # GitHub 全权维护 / GitHub maintainer
     │   └── SKILL.md
+    ├── macro-data-watch/            # 宏观数据监控 / Macro data watch
     │   └── SKILL.md
-    └── macro-data-watch/            # 宏观数据监控 / Macro data watch
+    ├── agent-safety-guard/          # 智能体安全守卫 / Agent safety guard
+    │   └── SKILL.md
+    └── x-data-fetcher/              # 获取 X 数据 / X data fetcher
         └── SKILL.md
 ```
 
