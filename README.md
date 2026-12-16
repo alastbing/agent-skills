@@ -28,6 +28,13 @@ npx skills add alastbing/agent-skills
 或把任意 skill 文件夹复制到你智能体的 skills 目录。每个 skill 就是一份 `SKILL.md`，无代码、无依赖。
 Or copy any skill folder into your agent's skills directory. Each skill is a single `SKILL.md` — no code, no dependencies.
 
+
+## 上架渠道 / Listed on
+
+- **skills.sh**（Vercel）：`npx skills add alastbing/agent-skills`，单装 `npx skills add alastbing/agent-skills --skill <name>` / Install all or one skill via the skills CLI.
+- **腾讯 SkillHub**：上架准备中 / Listing in preparation.
+- **魔搭 ModelScope Skills 中心**：上架准备中 / Listing in preparation.
+
 ## 仓库结构 / Layout
 
 ```
